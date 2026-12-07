@@ -12,6 +12,6 @@ redirect_from:
 
 I am a fourth-year PhD student in Operations Management at the Leeds School of Business, University of Colorado Boulder.
 
-My research focuses on consumer behavior and decision-making on digital platforms. I study how the way platforms present and update information shapes consumer choices. I use field experiments, causal inference, and statistical modeling to examine these questions, working with platform and clickstream data. My current research includes collaborations with Expedia Group’s Vrbo and 1000Farmacie.
+My research focuses on consumer behavior and decision-making on digital platforms. I study how the way platforms present and update information shapes consumer choices. I use field experiments and causal inference to examine these questions, working with platform and clickstream data. My recent research also examines how deceptive pricing strategies shape the purchase decisions AI shopping agents make on behalf of consumers. My work includes collaborations with major industry partners in online travel and e-commerce.
 
 Before starting my PhD, I received a B.A. in Economics from Bilkent University in 2023.
