@@ -8,4 +8,4 @@ redirect_from:
   - /resume/
 ---
 
-You can find my CV [here]({{ '/files/serkan-mehder-cv.pdf' | relative_url }}).
+*Under construction.*

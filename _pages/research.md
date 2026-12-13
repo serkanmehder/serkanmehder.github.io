@@ -5,7 +5,7 @@ permalink: /research/
 author_profile: true
 ---
 
-## Working Papers
+## Submitted/Working Papers
 
 ### The Effects of Price Transparency on Vacation Rentals: Evidence from California's Honest Pricing Law
 
@@ -20,7 +20,7 @@ Price transparency regulations are becoming increasingly common worldwide, yet t
 
 </details>
 
-**Presentations**
+**Conference Talks**
 
 - INFORMS Revenue Management and Pricing Conference (Columbia University, 2025; University of Michigan, 2026)
 - INFORMS Annual Meeting (Atlanta, 2025)
@@ -30,7 +30,7 @@ Price transparency regulations are becoming increasingly common worldwide, yet t
 
 (joint with Domenico Fabrizi, Jiankun Sun, Ovunc Yilmaz and Zifeng Zhao)
 
-*Under review, Manufacturing & Service Operations Management*
+*Major revision, Manufacturing & Service Operations Management*
 
 <details markdown="1">
 <summary>Abstract</summary>
@@ -39,7 +39,7 @@ Price transparency regulations are becoming increasingly common worldwide, yet t
 
 </details>
 
-**Presentations**
+**Conference Talks**
 
 - INFORMS Annual Meeting (Atlanta, 2025)
 - INFORMS Manufacturing and Service Operations Management Conference (Harvard University, 2026)
