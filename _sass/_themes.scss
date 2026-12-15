@@ -40,8 +40,8 @@ $type-size-6                : 0.75em;   // ~12px
 $type-size-7                : 0.6875em; // ~11px
 $type-size-8                : 0.625em;  // ~10px
 
-$global-font-family         : $sans-serif;
-$header-font-family         : $sans-serif;
+$global-font-family: $sans-serif;
+$header-font-family: $sans-serif;
 $caption-font-family        : $serif;
 
 /* ==========================================================================
@@ -102,4 +102,23 @@ $vimeo-color                : #1ab7ea;
 $vine-color                 : #00bf8f;
 $youtube-color              : #bb0000;
 $xing-color                 : #006567;
-   
+
+/* Slate Blue · revised */
+html:root {
+  --global-base-color: #245D89;
+  --global-bg-color: #F3F6FA;
+  --global-footer-bg-color: #E6EDF4;
+  --global-border-color: #CBD8E4;
+  --global-dark-border-color: #CBD8E4;
+  --global-code-background-color: #E6EDF4;
+  --global-code-text-color: #253745;
+  --global-fig-caption-color: #536777;
+  --global-link-color: #245D89;
+  --global-link-color-hover: #164461;
+  --global-link-color-visited: #514D80;
+  --global-masthead-link-color: #253745;
+  --global-masthead-link-color-hover: #245D89;
+  --global-text-color: #253745;
+  --global-thead-color: #E6EDF4;
+  --global-text-color-light: #536777;
+}

@@ -2,7 +2,8 @@
 layout: single
 title: "Teaching"
 permalink: /teaching/
-author_profile: true
+author_profile: false
+title_in_content: true
 class_photos:
   - image: /images/class-photo-1.jpg
     caption: BCOR 2206-3 (Spring 2025)
@@ -14,19 +15,35 @@ class_photos:
     caption: BCOR 2206-9 (Fall 2026)
 ---
 
-## Instructor
+<div class="teaching-layout" markdown="1">
+<div class="teaching-info" markdown="1">
 
-- [BCOR 2206: Principles of Operations Management](https://experts.colorado.edu/display/coursename_BCOR-2206) — Spring 2025, Fall 2026
+<h1 class="page__title" itemprop="headline">{{ page.title | escape }}</h1>
 
-[View my Rate My Professors profile](https://www.ratemyprofessors.com/professor/3076724)
+**University of Colorado Boulder - Leeds School of Business**
+{: .teaching-university}
 
-## Teaching assistant
+Instructor
 
-- [BCOR 2206: Principles of Operations Management](https://experts.colorado.edu/display/coursename_BCOR-2206) — 2024–2025
-- [CS 125: Introduction to Data Analysis for Social Sciences](https://catalog.bilkent.edu.tr/course/c11125.html) — 2021
+- [BCOR 2206: Principles of Operations Management](https://experts.colorado.edu/display/coursename_BCOR-2206)<br>
+  <span class="teaching-dates">Spring 2025, Fall 2026</span>
+  - *[View my Rate My Professors profile](https://www.ratemyprofessors.com/professor/3076724)*
+  {: .teaching-rating}
+{: .course-list}
 
+**Bilkent University**
 
-## Class photos
+Teaching Assistant
+
+- [CS 125: Introduction to Data Analysis for Social Sciences](https://catalog.bilkent.edu.tr/course/c11125.html)<br>
+  <span class="teaching-dates">Fall 2021</span>
+{: .course-list}
+
+</div>
+
+<div class="teaching-photos" markdown="1">
 
 {% include class-photo-album.html %}
 
+</div>
+</div>

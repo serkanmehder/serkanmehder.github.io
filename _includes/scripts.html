@@ -6,3 +6,14 @@
 {% include analytics.html %}
 
 {% include comments-providers/scripts.html %}
+
+
+<script>
+  for (const link of document.querySelectorAll('a[href]')) {
+    const url = new URL(link.href);
+    if ((url.protocol === 'https:' || url.protocol === 'http:') && url.origin !== location.origin) {
+      link.target = '_blank';
+      link.relList.add('noopener');
+    }
+  }
+</script>

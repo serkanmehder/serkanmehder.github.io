@@ -444,3 +444,125 @@
   font-size: $type-size-6;
   text-transform: uppercase;
 }
+
+
+// Mark paper entries without changing the nested conference-talk lists.
+.page__content .paper-list {
+  list-style-type: square;
+  padding-inline-start: 1.35em;
+
+  > li + li {
+    margin-block-start: 1.6em;
+  }
+
+  > li > h3 {
+    margin-block-start: 0;
+  }
+}
+
+.page__content .paper-list > li {
+  > .paper-authors {
+    margin-block-end: 0.35rem;
+  }
+
+  > .paper-status {
+    list-style-type: square;
+    font-size: 0.85em;
+    margin-block: 0 1rem;
+    padding-inline-start: 1.25em;
+
+    > li + li {
+      margin-block-start: 0.2em;
+    }
+  }
+}
+
+
+.page__content .research-section {
+  margin-block: 0 1rem;
+  scroll-margin-block-start: $masthead-height;
+
+  > summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 0.8rem 0.65rem;
+    border-bottom: 1px solid var(--global-dark-border-color);
+    cursor: pointer;
+
+    &::-webkit-details-marker { display: none; }
+
+    > h2 {
+      margin: 0;
+      padding: 0;
+      border: 0;
+    }
+
+    &::after {
+      content: "";
+      flex: none;
+      width: 0.55em;
+      height: 0.55em;
+      border: solid currentColor;
+      border-width: 0 2px 2px 0;
+      transform: rotate(45deg);
+      margin-inline-end: 0.15em;
+    }
+  }
+
+  &[open] > summary {
+    margin-block-end: 0.85rem;
+
+    &::after { transform: rotate(225deg); }
+  }
+}
+
+.page__content .course-list {
+  margin-block-start: 0;
+  list-style-type: square;
+  padding-inline-start: 1.35em;
+}
+
+.page__content .teaching-info > .page__title {
+  margin-block-end: 1.5em;
+}
+
+.page__content .course-list > li > .teaching-rating {
+  list-style-type: square;
+  font-size: 0.85em;
+  margin-block: 0.35rem 0;
+  padding-inline-start: 1.25em;
+}
+
+.page__content .teaching-info > p {
+  margin-block-end: $indent-var * 0.5;
+}
+
+
+.page:has(.teaching-layout) {
+  @include breakpoint($large) {
+    float: none;
+    width: 100%;
+  }
+}
+
+.page__content .teaching-layout {
+  display: grid;
+  gap: 1.25rem 2rem;
+
+  > * { min-width: 0; }
+
+  @media (min-width: 70em) {
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+    align-items: start;
+  }
+}
+
+.teaching-photos > .photo-album {
+  margin-block-start: 0;
+}
+
+.teaching-info .teaching-dates {
+  font-size: 0.85em;
+}
