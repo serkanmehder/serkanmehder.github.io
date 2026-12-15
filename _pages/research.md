@@ -33,3 +33,5 @@ author_profile: true
 ## Work in Progress
 
 ### Old Tricks, New Shoppers: Deceptive Pricing Strategies and Shopping Agents
+
+(joint with Maxime Cohen, Vicki Morwitz and Ovunc Yilmaz)
