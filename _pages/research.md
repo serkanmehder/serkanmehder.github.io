@@ -8,7 +8,7 @@ author_profile: true
 <details class="research-section" id="submittedworking-papers" open="open" markdown="1">
 <summary><h2>Submitted/Working Papers</h2></summary>
 
-- ### [Price Transparency in Two-Sided Markets: Evidence from California’s Honest Pricing Law](https://www.dropbox.com/scl/fi/5w1xp2usvqegni5wlt8kx/price-transparency-in-two-sided-markets.pdf?rlkey=kzkondzq03fdxjq6qb39zqnt6&st=g51fczsq&dl=0)
+- ### [Price Transparency in Two-Sided Markets: Evidence from California’s Honest Pricing Law](https://maxccohen.github.io/price-transparency-in-two-sided-markets.pdf)
 
   with Maxime Cohen, Armin Khamoshi and Ovunc Yilmaz
   {: .paper-authors}
