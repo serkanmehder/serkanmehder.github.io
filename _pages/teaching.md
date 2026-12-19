@@ -27,8 +27,8 @@ Instructor
 
 - [BCOR 2206: Principles of Operations Management](https://experts.colorado.edu/display/coursename_BCOR-2206)<br>
   <span class="teaching-dates">Spring 2025, Fall 2026</span>
-  - *Spring 2025: Instructor rating 4.36/5 (113 students)*
-  - *Fall 2026: Instructor rating 4.63/5 (152 students)*
+  - *Fall 2026: 152 students, instructor rating 4.63/5*
+  - *Spring 2025: 113 students, instructor rating 4.36/5*
   - *[View my Rate My Professors profile](https://www.ratemyprofessors.com/professor/3076724)*
   {: .teaching-rating}
 {: .course-list}
@@ -40,6 +40,8 @@ Teaching Assistant
 - [CS 125: Introduction to Data Analysis for Social Sciences](https://catalog.bilkent.edu.tr/course/c11125.html)<br>
   <span class="teaching-dates">Fall 2021</span>
 {: .course-list}
+
+<p class="teaching-note" style="font-size: 0.7em; color: #6f777d; margin-top: 2em;">Instructor ratings are from CU Boulder's Faculty Course Questionnaires (FCQ), on a 5-point scale.</p>
 
 </div>
 
