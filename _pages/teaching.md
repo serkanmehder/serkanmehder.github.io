@@ -29,7 +29,7 @@ Instructor
   <span class="teaching-dates">Spring 2025, Fall 2026</span>
   - *Fall 2026: 152 students, instructor rating 4.63/5*
   - *Spring 2025: 113 students, instructor rating 4.36/5*
-  - *[View my Rate My Professors profile](https://www.ratemyprofessors.com/professor/3076724)*
+  - {: .no-bullet} *[View my Rate My Professors profile](https://www.ratemyprofessors.com/professor/3076724)*
   {: .teaching-rating}
 {: .course-list}
 

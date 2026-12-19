@@ -535,6 +535,10 @@
   padding-inline-start: 1.25em;
 }
 
+.page__content .teaching-rating > li.no-bullet {
+  list-style-type: none;
+}
+
 .page__content .teaching-info > p {
   margin-block-end: $indent-var * 0.5;
 }
