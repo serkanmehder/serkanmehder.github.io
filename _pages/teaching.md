@@ -27,6 +27,8 @@ Instructor
 
 - [BCOR 2206: Principles of Operations Management](https://experts.colorado.edu/display/coursename_BCOR-2206)<br>
   <span class="teaching-dates">Spring 2025, Fall 2026</span>
+  - *Spring 2025: Instructor rating 4.36/5 (113 students)*
+  - *Fall 2026: Instructor rating 4.63/5 (152 students)*
   - *[View my Rate My Professors profile](https://www.ratemyprofessors.com/professor/3076724)*
   {: .teaching-rating}
 {: .course-list}
