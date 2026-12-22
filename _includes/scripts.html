@@ -14,6 +14,12 @@
     if ((url.protocol === 'https:' || url.protocol === 'http:') && (url.origin !== location.origin || url.pathname.endsWith('.pdf'))) {
       link.target = '_blank';
       link.relList.add('noopener');
+      link.addEventListener('click', () => {
+        if (window.goatcounter && window.goatcounter.count) {
+          const name = url.origin === location.origin ? url.pathname.split('/').pop() : url.hostname + url.pathname;
+          window.goatcounter.count({ path: 'click: ' + name, title: link.textContent.trim(), event: true });
+        }
+      });
     }
   }
 </script>
